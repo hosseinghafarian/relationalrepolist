@@ -1,0 +1,21 @@
+List of repos about Relational data modeling 
+
+https://github.com/mikomel/wild-relation-network
+It contains a model for simple relational modeling
+which works on object pairs, and triples
+
+https://github.com/gngdb/relational/tree/master
+It contains a very simple library which contains relation
+as a product pair of two sets. It also, adds embedding for
+  a embedding it. 
+
+https://github.com/tulip/relationalize
+For converting a set of json objects into relational-friendly format
+
+https://github.com/kurtbrose/relativity
+This is a library which handles multiple tables with keys, very interesting
+
+
+
+
+
